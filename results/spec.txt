@@ -1,0 +1,26 @@
+Captured: 2026-12-03 12:22:32 UTC
+
+## Machine
+CPU:    Intel(R) Core(TM) i7-4870HQ CPU @ 2.50GHz
+Cores:  4 physical / 8 logical
+RAM:    16 GB
+OS:     macOS 12.7.6 (x86_64)
+
+## Toolchain
+php        PHP 8.5.1 (cli) (built: Jan  7 2026 06:44:08) (NTS)
+composer   Composer version 2.11.3 2026-11-24 10:14:18
+cargo      cargo 1.100.0 (3acc79c0c 2026-11-05)
+rustc      rustc 1.100.0 (0ef1bc386 2026-11-09)
+oha        oha 1.17.0
+sqlite3    3.37.0 2021-12-09 01:34:53 9ff244ce0739f8ee52a3e9671adb4ee54c83c640b02e3f9d185fd2f9a179aapl
+go         go version go1.27.4 darwin/amd64
+php-fpm    PHP 8.5.1 (fpm-fcgi) (built: Jan  7 2026 06:44:08) (NTS)
+
+## PHP settings that change the result
+memory_limit => 128M => 128M
+opcache.enable => On => On
+opcache.enable_cli => Off => Off
+opcache.jit => disable => disable
+opcache.jit_buffer_size => 64M => 64M
+opcache.memory_consumption => 128 => 128
+opcache.validate_timestamps => On => On

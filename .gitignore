@@ -1,0 +1,24 @@
+# Dependencies and build output — regenerated, never committed
+php/vendor/
+rust/target/
+go/app
+node_modules/
+
+# Laravel runtime state
+php/.env
+php/storage/framework/cache/*
+php/storage/framework/sessions/*
+php/storage/framework/views/*
+php/storage/logs/*
+php/bootstrap/cache/*
+
+# The benchmark database is seeded by a script, not committed
+*.sqlite
+*.sqlite-journal
+
+# Local only
+.DS_Store
+.idea/
+.vscode/
+
+# results/ IS committed on purpose — the raw runs are the evidence.
